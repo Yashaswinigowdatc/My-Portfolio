@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="assets\images\avatar.png" alt="Yashaswini T C" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Yashaswini T C">Yashaswini T C</h1>
+
+          <p class="title">Full Stack Developer | Test Automation Enthusiast</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:xyz@gmail.com" class="contact-link">yashaswinigowda571@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+12133522795" class="contact-link">+91 9964711248</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="1982-06-23">24 March, 2003</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Karnataka, India</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Certifications</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        
+
+          
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+           I am a passionate and motivated Full Stack Developer, recently graduated in Computer Science with strong academic background.
+           I have hands-on experience in building responsive and dynamic web applications using Java, Python, HTML, CSS, Django, AngularJS, and MySQL.
+           I enjoy transforming ideas into real-world applications and continuously learning new technologies to expand my skill set.
+          </p>
+
+          <p>
+          Alongside development, I am equally skilled in software testing. I have pratical experience with manual testing as well as automation frameworks
+          such as Selenium and TestNG, which help ensure the reliability and quality of applications. My ability to combine development with testing allowa me to deliver end to end solutions
+          that are efficient, scalable and bug-free.  
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Projects</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title"> AI-Based Parcel Delivery Time Slot Prediction</h4>
+
+                <p class="service-item-text">
+               
+Designed scalable solution for postal services, aligning with industry standards (e.g., Amazon, DHL) to 
+modernize traditional delivery
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Full -Stack Web Application (Django)</h4>
+
+                <p class="service-item-text">
+                  Built an email and SMS sender using Django and Twilio API.Demonstrated integration of backend logic with frontend forms and database handling.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">OpenCart Test Automation</h4>
+
+                <p class="service-item-text">
+                  Designed and automated test cases using Selenium and TestNG. Validated key functionalities such as login, product selection, and checkout.
+                </p>
+              </div>
+
+            </li>
+
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials
+        -->
+
+
+        <!--
+          - testimonials modal
+        -->
+
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+         
+
+      
+
+          </section>
+
+        </div>
+
+
+        <!--
+          - clients
+        -->
+
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Bachelor of Engineering in Computer Science and Engineering </h4>
+
+              <span>2021 — 2025</span>
+
+              <p class="timeline-text">
+              SJC Institute of Technology, Chikkaballapur under Visvesvaraya Technological University | CGPA:9.23
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Pre-University (PCMB)</h4>
+
+              <span>2019 — 2021</span>
+
+              <p class="timeline-text">
+               BGS PU College , Shidlagatta
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">10th Grade</h4>
+
+              <span>2018 — 2019</span>
+
+              <p class="timeline-text">
+               BGS Public School,Shidlagatta
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Internship</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title"> Training</h4>
+
+              <span>2024 - 2025</span>
+
+              <p class="timeline-text">
+               Hands-on training in DevOps and AI-driven workflows , Gained exposure to CI/CD pipelines, Docker, and Jenkins.
+             </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Machine Learming Internship | YBI Foundation</h4>
+
+              <span>2023</span>
+
+              <p class="timeline-text">
+                Worked on ML-based projects, gaining pratical insights into model building and deployment.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Workshops & Volunteering</h4>
+
+              <span>2022 - 2023</span>
+
+              <p class="timeline-text">
+              Attended a software Testing workshop at SJC Institute of Technology. Active in coding clubs and college tech events. 
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Core Java</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Python</h5>
+                <data value="70">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">HTML/CSS</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">MySQL</h5>+
+                <data value="50">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+                    <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Django | AngularJS | Selenium</h5>
+                <data value="50">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #Certifications
+      -->
+
+      <article class="certifications" data-page="certifications">
+
+        <header>
+          <h2 class="h2 article-title">Certifications</h2>
+        </header>
+
+        <section class="projects">
+         
+
+      <!--certificate 1-->
+         
+          <figure class="project-img">
+            <img src="assets\images\DevOps.png" alt="AI-DevOps Training Certificate" style="width: 500px; height: auto; display: block; margin: auto;">
+          </figure>
+          <h3 class="project-title">AI-DevOps Engineer Training</h3>
+          <p class="project-category">Rooman Technologies</p>
+     
+   
+
+      <!-- Certificate 2 -->
+  
+       
+          <figure class="project-img">
+            <img src="assets\images\ML.png" alt="Machine Learning Internship Certificate" style="width: 500px; height: auto; display: block; margin: auto;">
+          </figure>
+          <h3 class="project-title">Machine Learning Internship</h3>
+          <p class="project-category">YBI Foundation</p>
+        
+   
+
+      <!-- Certificate 3 -->
+      
+        <a href="assets/certificates/testing-workshop.pdf" target="_blank">
+          <figure class="project-img">
+            <img src="assets/images/IBM.png" alt="Software Testing Workshop Certificate" style="width: 500px; height: auto; display: block; margin: auto;">
+          </figure>
+          <h3 class="project-title">Project Participation</h3>
+          <p class="project-category">IBM</p>
+     
+            <!-- Certificate 4 -->
+      
+        <a href="assets/certificates/testing-workshop.pdf" target="_blank">
+          <figure class="project-img">
+            <img src="assets/images/python.png" alt="Software Testing Workshop Certificate" style="width: 500px; height: auto; display: block; margin: auto;">
+          </figure>
+          <h3 class="project-title">Course Completion</h3>
+          <p class="project-category">Aqumen Automation pvt lmt </p>
+     
+    
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+            </button>
+
+            <ul class="select-list">
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+
+
+
+
+
+
+
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+      <!--
+        - #BLOG
+      -->
+
+      <article class="blog" data-page="blog">
+
+
+
+     
+
+               
+       
+
+                
+
+             
+        
+
+         
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+<!-- #CONTACT -->
+<article class="contact" data-page="contact">
+
+  <header>
+    <h2 class="h2 article-title">Contact</h2>
+  </header>
+
+  <section class="contact-info">
+    <ul class="contacts-list">
+
+      <li class="contact-item">
+        <div class="icon-box">
+          <ion-icon name="mail-outline"></ion-icon>
+        </div>
+        <div class="contact-info">
+          <p class="contact-title">Email</p>
+          <a href="mailto:yashaswinigowda571@gmail.com" class="contact-link">yashaswinigowda571@gmail.com</a>
+        </div>
+      </li>
+
+      <li class="contact-item">
+        <div class="icon-box">
+          <ion-icon name="call-outline"></ion-icon>
+        </div>
+        <div class="contact-info">
+          <p class="contact-title">Phone</p>
+          <a href="tel:+919964711248" class="contact-link">+91 99647 11248</a>
+        </div>
+      </li>
+
+      <li class="contact-item">
+        <div class="icon-box">
+          <ion-icon name="logo-linkedin"></ion-icon>
+        </div>
+        <div class="contact-info">
+          <p class="contact-title">LinkedIn</p>
+          <a href="https://www.linkedin.com/in/yashaswini-t-c-536852268" target="_blank" class="contact-link">linkedin.com/in/Yashaswini</a>
+        </div>
+      </li>
+
+      <li class="contact-item">
+        <div class="icon-box">
+          <ion-icon name="logo-github"></ion-icon>
+        </div>
+        <div class="contact-info">
+          <p class="contact-title">GitHub</p>
+          <a href="https://github.com/Yashaswinigowdatc" target="_blank" class="contact-link">github.com/Yashaswini</a>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="contact-form">
+    <h3 class="h3 form-title">Send me a message</h3>
+    <form action="#" method="post" class="form" data-form>
+      <div class="input-wrapper">
+        <input type="text" name="fullname" class="form-input" placeholder="Full name" required>
+        <input type="email" name="email" class="form-input" placeholder="Email address" required>
+      </div>
+      <textarea name="message" class="form-input" placeholder="Your Message" required></textarea>
+      <button class="form-btn" type="submit">
+        <ion-icon name="paper-plane"></ion-icon>
+        <span>Send</span>
+      </button>
+    </form>
+  </section>
+
+</article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+<!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
